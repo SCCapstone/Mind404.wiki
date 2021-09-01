@@ -1,0 +1,2 @@
+### **Week of August 29th - September 4th**
+Met up with team. Came up with an idea for an application, discussed roles and software needed to accomplish task. Created milestone tabs on github for class milestones/ deadlines.
