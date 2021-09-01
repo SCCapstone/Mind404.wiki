@@ -1,0 +1,2 @@
+### **Week of August 29th - September 4th**
+Met with team, discussed project goals and description as well as concluded on communication platform & meeting schedule.  Began learning java script syntax and functionality.
