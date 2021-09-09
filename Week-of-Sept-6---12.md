@@ -1,0 +1,1 @@
+This week I completed the Gerald Keith Personas including his 3 things he wants as well as his background and image page. 
