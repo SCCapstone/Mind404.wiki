@@ -9,3 +9,9 @@
 5. As Gerald Keith I want to be able to see workers background information so that I know whom I'm sending to my parents house is safe. IE: Hometown, Background Check, Ratings, etc. 
 
 6. As Gerald Keith I want a way to be able to enable two factor authentication to ensure that my saved data cannot be hacked. 
+
+7. As Josh Horton I want a way to rate and see ratings for customers.
+
+8. As Josh Horton I want a way to verify my qualifications in order to attract potential customers and stand out from the competition.
+
+9. As Josh Horton I want a way to be paid through the app upon completion of service(s).
