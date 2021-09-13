@@ -1,3 +1,7 @@
 ### **Week of August 30th - September 5th**
 
 Met with team to discuss and decide on semester's project. Added Team Organization Wiki. Started Personal Log.
+
+### **Week of September 6th - September 12th**
+
+Fixed "Project Assignment" wiki page bug. Split the "Personas and User Stories" assignment team. Did 3 user stories.
