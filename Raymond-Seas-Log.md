@@ -5,4 +5,4 @@ Met with team, discussed project goals and description as well as concluded on c
 Created third persona. Began looking into react native.
 
 ### **Week of September 13th - September 20th**
-Continued learning react native
+Continued learning react native, worked with team to solve issues with previous milestones
