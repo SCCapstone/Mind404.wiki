@@ -5,3 +5,7 @@ I emailed the professor to get Douglas Wendel and I on the team. I started worki
 # Week of Sept 5 - Sept 12
 
 I made the Karen Smith Persona and 3 user stories based off of that persona. 
+
+# Week of Sept 12 - Sept 19
+
+I researched react native programming syntax and techniques.
