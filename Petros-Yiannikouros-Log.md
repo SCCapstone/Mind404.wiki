@@ -5,3 +5,7 @@ Met with team to discuss and decide on semester's project. Added Team Organizati
 ### **Week of September 6th - September 12th**
 
 Fixed "Project Assignment" wiki page bug. Split the "Personas and User Stories" assignment team. Did 3 user stories.
+
+### **Week of September 13th - September 19th**
+
+Discussed with team to address issues and future deadlines.
