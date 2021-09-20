@@ -3,3 +3,6 @@ Met up with team. Came up with an idea for an application, discussed roles and s
 
 ### **Week of September 5th- September 11th**
 Coordinated with group to meet persona milestone requirements. 
+
+### **Week of September 12th- September 18th**
+Did more research on app development using the react native platform. 
