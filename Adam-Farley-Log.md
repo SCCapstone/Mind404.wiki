@@ -9,3 +9,7 @@ I made the Karen Smith Persona and 3 user stories based off of that persona.
 # Week of Sept 12 - Sept 19
 
 I researched react native programming syntax and techniques.
+
+# Week of Sept 19 - Sept 26
+
+I met with the team twice to discuss the app design. I helped go over the diagram template of how our app was going to work. I created the login features on the design of our app.
