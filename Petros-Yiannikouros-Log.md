@@ -9,3 +9,7 @@ Fixed "Project Assignment" wiki page bug. Split the "Personas and User Stories" 
 ### **Week of September 13th - September 19th**
 
 Discussed with team to address issues and future deadlines.
+
+### **Week of September 20th - September 26th**
+
+Worked on Design Milestone with team. Constructed a sketch on Balsamiq. Met with team to finalize design and submission.
