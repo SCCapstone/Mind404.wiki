@@ -6,3 +6,6 @@ Coordinated with group to meet persona milestone requirements.
 
 ### **Week of September 12th- September 18th**
 Did more research on app development using the react native platform. 
+
+### **Week of September 19th- September 25th**
+Worked with team on designing the flow of the application. 
