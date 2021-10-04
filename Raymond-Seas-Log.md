@@ -9,3 +9,6 @@ Continued learning react native, worked with team to solve issues with previous 
 
 ### **Week of September 21th - September 28th**
 Worked on wireframes for design milestone, created theme for app
+
+### **Week of September 29th - October 6th**
+Worked on getting react native set up on my computer, watched lectures for upcoming milestones
