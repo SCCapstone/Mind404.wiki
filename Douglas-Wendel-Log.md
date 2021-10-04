@@ -14,3 +14,6 @@ Met with our group to discuss how we are going to go about working on the design
 # Week of 18 - 26
 
 Created a diagram to help us have a brief overview for our milestone. 
+
+# Week of September 27 - October 3
+Began doing personal research on 
