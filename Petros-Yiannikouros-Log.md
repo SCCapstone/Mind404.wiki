@@ -13,3 +13,7 @@ Discussed with team to address issues and future deadlines.
 ### **Week of September 20th - September 26th**
 
 Worked on Design Milestone with team. Constructed a sketch on Balsamiq. Met with team to finalize design and submission.
+
+### **Week of September 27th - October 3rd**
+
+Researching technologies.
