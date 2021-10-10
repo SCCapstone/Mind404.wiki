@@ -1,0 +1,59 @@
+# Requirements
+
+**1.1    Login**
+
+This is the first interactive screen the user will see.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Main%20Menu.png">
+
+
+**1.2    Create an account**
+
+There are two possible accounts to create. Accounts will be stored in either JSON or another backend database.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20provider.png">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20user.png">
+
+1.3.1  Edit profile
+
+1.3.2  Add contact information
+
+1.4    Update user settings
+
+1.5    Delete account
+
+1.6    view past services
+
+1.7    view past costumers
+
+2.1    View services
+
+2.2    Filter through services
+
+2.3    view services on a map
+
+2.4    Post services
+
+3.1    Purchase service
+
+3.2    Pay through use of service such as PayPal
+
+4      Communicate with other users via email
+
+5.1    Rate as customer
+
+5.2    Rate as provider
+
+6.1    cancel service
+
+7.1    App looks well formatted on android phones
+
+7.2    Color Scheme is pleasing
+
+7.3    Functionality of buttons is sound
+
+7.4    Navigation
+
+8.1    Maintain accurate database
+
+8.2    User information is secure
