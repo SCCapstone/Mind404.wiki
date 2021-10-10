@@ -51,17 +51,23 @@ Users will be able to select various payment methods in order to complete the tr
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Page.png">
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Thanks.png">
 
-**4      Communicate with other users via email**
+**4.1   Communicate with other users via email**
+
+Users will be able to contact providers based on their provided contact information
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Appointments%20Page.PNG">
 
 **5.1    Rate as customer**
 
-**5.2    Rate as provider**
+Users will be able to leave ratings on providers based on previous services by clicking on the profile's rating
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Updated Profile Page.PNG">
 
 **6.1    cancel service**
 
 User will be able to view and cancel scheduled appointments at their discretion
 
-<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Capture.PNG">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Appointments%20Page.PNG">
 
 **7.1    App looks well formatted on android phones**
 
