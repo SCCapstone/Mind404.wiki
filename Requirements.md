@@ -35,14 +35,17 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 2.4    Post services
 
 **3.1    Purchase service**
+
 Users will be able to purchase a service from a provider that fits the task they need completed as time frame necessary.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Page.png">
 
 **3.2    Pay through use of service such as PayPal**
+
 Users will be able to select various payment methods in order to complete the transaction between provider and consumer.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Page.png">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Thanks.png">
 
 **4      Communicate with other users via email**
 
