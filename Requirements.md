@@ -22,6 +22,8 @@ Users will be able to edit their profile as needed.
 
 1.3.2  Add contact information
 
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
+
 1.4    Update user settings
 
 1.5    Delete account
