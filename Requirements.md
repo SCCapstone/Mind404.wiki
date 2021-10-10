@@ -14,9 +14,7 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20provider.png">
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20user.png">
 
-**1.3.1  Edit profile**
-
-
+1.3.1  Edit profile
 
 1.3.2  Add contact information
 
@@ -36,16 +34,23 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 
 2.4    Post services
 
+<img width="200" height="400" src=" ">
 3.1    Purchase service
 
+
+<img width="200" height="400" src=" ">
 3.2    Pay through use of service such as PayPal
 
 4      Communicate with other users via email
 
 5.1    Rate as customer
 
+
+<img width="200" height="400" src=" ">
 5.2    Rate as provider
 
+
+<img width="200" height="400" src=" ">
 6.1    cancel service
 
 7.1    App looks well formatted on android phones
