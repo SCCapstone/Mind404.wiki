@@ -65,12 +65,25 @@ User will be able to view and cancel scheduled appointments at their discretion
 
 **7.1    App looks well formatted on android phones**
 
+Overall aesthetic of the app will be easy to use and visually understandable so that the user has minimal issues navigating features
+
 **7.2    Color Scheme is pleasing**
+
+Color scheme will be orange, gray and white as shown in wireframes.
 
 **7.3    Functionality of buttons is sound**
 
-**7.4    Navigation**
+Buttons will not be left without purpose after being inserted into the UI (no function less buttons) 
+
+**7.4    Smooth Navigation**
+
+App will be easy to navigate and settings and features will be simple to access
 
 **8.1    Maintain accurate database**
 
+Services and users on the app will be consistently and constantly updated in order to preserve accuracy on the app.
+
 **8.2    User information is secure**
+
+User personal and private information will be protected and secured on a database
+
