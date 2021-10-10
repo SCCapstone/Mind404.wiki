@@ -32,43 +32,43 @@ There will be a settings menu with multiple options.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
-1.5    Delete account
+**1.5    Delete account**
 
 There will be an option to delete account/profile.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Delete%20Profile.png">
 
-1.6    View past services
+**1.6    View past services**
 
 User will have ability to view past services.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
 
-1.7    View past customers
+**1.7    View past customers**
 
 Providers should be able to see their past customers.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Customers.png">
 
-2.1    View services
+**2.1    View services**
 
 A list of services will be shown to a user.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
-2.2    Filter through services
+**2.2    Filter through services**
 
 User will have ability to filter through the services.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
-2.3    View services on a map
+**2.3    View services on a map**
 
 The home screen will have a map of services nearby.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Home%20Page.png">
 
-2.4    Post services
+**2.4    Post services**
 
 The user will be able to post any service(s) they are offering.
 
