@@ -14,19 +14,19 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20provider.png">
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20user.png">
 
-1.3.1  Edit profile
+**1.3.1  Edit profile**
 
 Users will be able to edit their profile as needed.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/b63adae3669cf8107fa7842f0c915d40c473e33b/images/Profile%20Edit.png">
 
-1.3.2  Add contact information
+**1.3.2  Add contact information**
 
 Users will be able to add and update contact information.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
 
-1.4    Update user settings
+**1.4    Update user settings**
 
 There will be a settings menu with multiple options.
 
@@ -34,17 +34,45 @@ There will be a settings menu with multiple options.
 
 1.5    Delete account
 
-1.6    view past services
+There will be an option to delete account/profile.
 
-1.7    view past costumers
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Delete%20Profile.png">
+
+1.6    View past services
+
+User will have ability to view past services.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
+
+1.7    View past customers
+
+Providers should be able to see their past customers.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Customers.png">
 
 2.1    View services
 
+A list of services will be shown to a user.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
+
 2.2    Filter through services
 
-2.3    view services on a map
+User will have ability to filter through the services.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
+
+2.3    View services on a map
+
+The home screen will have a map of services nearby.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Home%20Page.png">
 
 2.4    Post services
+
+The user will be able to post any service(s) they are offering.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Post.png">
 
 **3.1    Purchase service**
 
