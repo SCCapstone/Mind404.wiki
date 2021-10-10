@@ -16,6 +16,10 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 
 1.3.1  Edit profile
 
+Users will be able to edit their profile as needed.
+
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/b63adae3669cf8107fa7842f0c915d40c473e33b/images/Profile%20Edit.png">
+
 1.3.2  Add contact information
 
 1.4    Update user settings
