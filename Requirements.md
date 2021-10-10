@@ -34,23 +34,16 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 
 2.4    Post services
 
-<img width="200" height="400" src=" ">
 3.1    Purchase service
 
-
-<img width="200" height="400" src=" ">
 3.2    Pay through use of service such as PayPal
 
 4      Communicate with other users via email
 
 5.1    Rate as customer
 
-
-<img width="200" height="400" src=" ">
 5.2    Rate as provider
 
-
-<img width="200" height="400" src=" ">
 6.1    cancel service
 
 7.1    App looks well formatted on android phones
