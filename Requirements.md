@@ -53,20 +53,24 @@ Users will be able to select various payment methods in order to complete the tr
 
 **4      Communicate with other users via email**
 
-5.1    Rate as customer
+**5.1    Rate as customer**
 
-5.2    Rate as provider
+**5.2    Rate as provider**
 
-6.1    cancel service
+**6.1    cancel service**
 
-7.1    App looks well formatted on android phones
+User will be able to view and cancel scheduled appointments at their discretion
 
-7.2    Color Scheme is pleasing
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Capture.PNG">
 
-7.3    Functionality of buttons is sound
+**7.1    App looks well formatted on android phones**
 
-7.4    Navigation
+**7.2    Color Scheme is pleasing**
 
-8.1    Maintain accurate database
+**7.3    Functionality of buttons is sound**
 
-8.2    User information is secure
+**7.4    Navigation**
+
+**8.1    Maintain accurate database**
+
+**8.2    User information is secure**
