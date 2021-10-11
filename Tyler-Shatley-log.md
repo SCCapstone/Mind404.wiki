@@ -9,3 +9,9 @@ Did more research on app development using the react native platform.
 
 ### **Week of September 19th- September 25th**
 Worked with team on designing the flow of the application. 
+
+### **Week of September 26th- October 2nd**
+Worked with team Requirements deadline.
+
+### **Week of October 3rd- October 9nth**
+https://github.com/SCCapstone/research-milestone-tylershatley
