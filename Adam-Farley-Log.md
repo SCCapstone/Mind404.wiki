@@ -17,3 +17,7 @@ I met with the team twice to discuss the app design. I helped go over the diagra
 # Week of Sept 26 - Oct 3
 
 Continuing my research and understanding of the technologies we are going to use to implement code. 
+
+#Week of Oct 3- Oct 10
+
+continued research on react native and coded my mini project. I also added the necessary additions to our design that the teacher requested. I also did 3 POC issues.
