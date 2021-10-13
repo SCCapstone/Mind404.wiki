@@ -17,3 +17,7 @@ Worked on Design Milestone with team. Constructed a sketch on Balsamiq. Met with
 ### **Week of September 27th - October 3rd**
 
 Researching technologies.
+
+### **Week of October 4th - October 10th**
+
+Helped group assignment for requirements and completed individual assignment in React Native.
