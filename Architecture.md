@@ -11,7 +11,7 @@ Libraries:
 <br />react-native-firebase/auth (authentication library for accounts https://firebase.google.com/products/auth/)
 
 Services:
-serv
+Firebase
 
 API's:
  api
@@ -31,4 +31,20 @@ Raymond: Graphics/Front end
 
 Petros: Settings (User, payment, etc.)
 
-Release:
+
+Release: android studio
+
+Development VM's/Containers:
+Android Studio- emulator source
+Visual Studio Code- code development
+npm - connection with emulator
+
+UML/State Maintenance:
+////
+
+Firebase schema:
+/////set of tables/documents with list of attributes and their types/////
+
+Common queries:
+
+Views of App:
