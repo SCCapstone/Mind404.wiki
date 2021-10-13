@@ -17,3 +17,6 @@ Created a diagram to help us have a brief overview for our milestone.
 
 # Week of September 27 - October 3
 Began doing personal research on react-native.
+
+# Week of October 3 - October 10
+Continued working with react-native
