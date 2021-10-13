@@ -1,17 +1,17 @@
-## Languages: 
-### React-native,
+Languages: 
+React-native,
 
-## Frameworks:
-### frame
+Frameworks:
+frame
 
-## Libraries:
-### lib
+Libraries:
+lib
 
-## Services:
-### serv
+Services:
+serv
 
-## API's:
-### api
+API's:
+ api
 
 ## Package/Build Manager:
 ### 
