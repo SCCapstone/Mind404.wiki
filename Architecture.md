@@ -1,14 +1,13 @@
 Languages: 
-React-native,
+React-native
 
 Frameworks:
-frame
+React-native
 
 Libraries:
 <br />react-native vector-icons
 <br />react-native-map-link
 <br />react-native-navigation (or react navigation)
-<br />rn-tourguide
 <br />react-native-firebase/auth (authentication library for accounts https://firebase.google.com/products/auth/)
 
 Services:
@@ -18,16 +17,18 @@ API's:
  api
 
 Package/Build Manager:
-***
+npm
 
 Personal Work Plan
 
-Tyler:
+Tyler: Location services
 
-Adam:
+Adam: Database, payment services
 
-Douglas:
+Douglas: Account creation, messaging, two-factor authentication
 
-Raymond:
+Raymond: Graphics/Front end
 
-Petros:
+Petros: Settings (User, payment, etc.)
+
+Release:
