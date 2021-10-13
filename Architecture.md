@@ -18,7 +18,11 @@ Package/Build Manager:
 
 Personal Work Plan
 Tyler
+
 Adam
+
 Douglas
+
 Raymond
+
 Petros:
