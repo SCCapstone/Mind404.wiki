@@ -17,12 +17,13 @@ Package/Build Manager:
 ***
 
 Personal Work Plan
-Tyler
 
-Adam
+Tyler:
 
-Douglas
+Adam:
 
-Raymond
+Douglas:
+
+Raymond:
 
 Petros:
