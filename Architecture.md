@@ -5,6 +5,7 @@ Frameworks:
 frame
 
 Libraries:
+<br />react-native vector-icons
 <br />react-native-map-link
 <br />react-native-navigation (or react navigation)
 <br />rn-tourguide
