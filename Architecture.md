@@ -13,14 +13,12 @@ serv
 API's:
  api
 
-## Package/Build Manager:
-### 
-
+Package/Build Manager:
 ***
 
-## Personal Work Plan
-### Tyler
-### Adam
-### Douglas
-### Rayseas
-### Petros:
+Personal Work Plan
+Tyler
+Adam
+Douglas
+Rayseas
+Petros:
