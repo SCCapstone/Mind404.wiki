@@ -20,5 +20,5 @@ Personal Work Plan
 Tyler
 Adam
 Douglas
-Rayseas
+Raymond
 Petros:
