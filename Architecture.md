@@ -5,7 +5,10 @@ Frameworks:
 frame
 
 Libraries:
-lib
+react-native-map-link
+react-native-navigation (or react navigation)
+rn-tourguide
+react-native-firebase/auth (authentication library for accounts https://firebase.google.com/products/auth/)
 
 Services:
 serv
