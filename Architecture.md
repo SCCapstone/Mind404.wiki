@@ -51,7 +51,7 @@ Views of App:
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Splash%20Screen.png">
 
-#### Splash Screen
+### Splash Screen
 <p>LargeLogo- displays the large Grubber Logo</p>
 <p>SplashBackground- 1 of 2 app backgrounds, this one shows on splash and login</p>
 
