@@ -107,95 +107,115 @@ Views of App:
 
 #### Home Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>Map- displays map with local service providers</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Updated%20Profile%20Page.PNG">
 
 #### Profile Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>StarRating- displays profiles rating</p>
+<p>Buttons- book, sends user to booking confirmation</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Page.png">
 
 #### Booking Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>Buttons- SelectService, dropdown menu to select service</p>
+<p>Calendar- allows user selection on date</p>
+<p>Payment- contains payment method and authorization features</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Thanks.png">
 
 #### Booking Thanks
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>LargeLogo- displays large Grubber logo</p>
+<p>Buttons- Return home, returns user to home</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Appointments%20Page.PNG">
 
 #### Appointments
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>Buttons- cancel, allows user to cancel appointments, Contact, displays providers contact information</p>
+<p>LargeLogo- Display large Grubber logo</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
 #### Settings
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>Buttons- buttons for each of the listed buttons bringing the user to the specified location</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
 #### Service Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>FilterButton- brings up filter menu<\p>
+<p>Services- displays services bubble containing pertinent information of services</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Filter%20page.png">
 
 #### Filter Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>FilterButton- brings up filter menu<\p>
+<p>FilterMenu- shows user optional filter options and filters services based on user selection</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Opened%20Listing%20Page.png">
 
 #### Opened Listing Page
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>StarRating- displays providers rating</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
 
 #### Contact Info
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>TextField- takes in user's information</p>
+<p>Buttons- Update, updates user info</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Delete%20Profile.png">
 
 #### Delete Profile
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>Buttons- Yes, Return Home</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Customers.png">
 
 #### Past Customers
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>ProfileBox- displays a users profile info</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
 
 #### Past Services
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>ServiceBox- displays services information</p>
+<p>FilterButton- brings up filter menu<\p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Profile%20Edit.png">
 
 #### Profile Edit
 <p>MainBackground- grubber background</p>
-<p></p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>TextField- takes in user information</p>
