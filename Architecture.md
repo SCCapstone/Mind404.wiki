@@ -52,7 +52,7 @@ Views of App:
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Splash%20Screen.png">
 
 #### Splash Screen
-
+<p>LargeLogo- displays the large Grubber Logo</p>
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Main%20Menu.png">
 
