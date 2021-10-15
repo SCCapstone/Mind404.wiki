@@ -58,7 +58,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Main%20Menu.png">
 
-#### Main Menu
+### Main Menu
 <p>LargeLogo- displays the large Grubber Logo</p>
 <p>SplashBackground- 1 of 2 app backgrounds, this one shows on splash and login</p>
 <p>Buttons- this component will house all individual buttons in the app; in this case login, create Account, and Continue as guest will lead all to the respective screens<\p>
@@ -66,7 +66,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Login%20Screen.png">
 
-#### Login Screen
+### Login Screen
 <p>MainBackground- grubber background</p>
 <p>TextField- will take in user information entered into textbox</p>
 <p>Buttons- login, click here to sign up</p>
@@ -74,14 +74,14 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Create%20Account.png">
 
-#### Create Account
+### Create Account
 <p>MainBackground- grubber background</p>
 <p>Buttons- create account as user, create account as provider</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Create%20Account%20as%20service%20user.png">
 
-#### Create an Account as user
+### Create an Account as user
 <p>MainBackground- grubber background</p>
 <p>TextField- gathers and distributes corresponding information the user enters</p>
 <p>Buttons- Submit, creates account<\p>
@@ -89,7 +89,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Create%20Account%20as%20service%20provider.png">
 
-#### Create an account as provider
+### Create an account as provider
 <p>MainBackground- grubber background</p>
 <p>TextField- gathers and distributes corresponding information the user enters</p>
 <p>Buttons- Submit, creates account<\p>
@@ -97,7 +97,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Registration%20Thanks.png">
 
-#### Registration Thanks
+### Registration Thanks
 <p>MainBackground- grubber background</p>
 <p>LargeLogo- displays large grubber logo<\p>
 <p>Buttons- Return to logo, returns user to login</p>
@@ -105,7 +105,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Home%20Page.png">
 
-#### Home Page
+### Home Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>Map- displays map with local service providers</p>
@@ -113,7 +113,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Updated%20Profile%20Page.PNG">
 
-#### Profile Page
+### Profile Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>StarRating- displays profiles rating</p>
@@ -122,7 +122,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Page.png">
 
-#### Booking Page
+### Booking Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>Buttons- SelectService, dropdown menu to select service</p>
@@ -132,7 +132,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Booking%20Thanks.png">
 
-#### Booking Thanks
+### Booking Thanks
 <p>MainBackground- grubber background</p>
 <p>LargeLogo- displays large Grubber logo</p>
 <p>Buttons- Return home, returns user to home</p>
@@ -140,7 +140,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Appointments%20Page.PNG">
 
-#### Appointments
+### Appointments
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>Buttons- cancel, allows user to cancel appointments, Contact, displays providers contact information</p>
@@ -149,7 +149,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
-#### Settings
+### Settings
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>Buttons- buttons for each of the listed buttons bringing the user to the specified location</p>
@@ -157,7 +157,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
-#### Service Page
+### Service Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>FilterButton- brings up filter menu<\p>
@@ -166,7 +166,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Filter%20page.png">
 
-#### Filter Page
+### Filter Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>FilterButton- brings up filter menu<\p>
@@ -175,7 +175,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Opened%20Listing%20Page.png">
 
-#### Opened Listing Page
+### Opened Listing Page
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>StarRating- displays providers rating</p>
@@ -183,7 +183,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
 
-#### Contact Info
+### Contact Info
 <p>MainBackground- grubber background</p>
 <p>TextField- takes in user's information</p>
 <p>Buttons- Update, updates user info</p>
@@ -191,14 +191,14 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Delete%20Profile.png">
 
-#### Delete Profile
+### Delete Profile
 <p>MainBackground- grubber background</p>
 <p>Buttons- Yes, Return Home</p>
 
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Customers.png">
 
-#### Past Customers
+### Past Customers
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>ProfileBox- displays a users profile info</p>
@@ -206,7 +206,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
 
-#### Past Services
+### Past Services
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>ServiceBox- displays services information</p>
@@ -215,7 +215,7 @@ Views of App:
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Profile%20Edit.png">
 
-#### Profile Edit
+### Profile Edit
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>TextField- takes in user information</p>
