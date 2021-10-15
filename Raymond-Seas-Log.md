@@ -15,3 +15,6 @@ Worked on getting react native set up on my computer, watched lectures for upcom
 
 ### **Week of September October 3th - October 10th**
 Completed research milestone, compiled list for requirement milestone, utilized react-native in a project
+
+### **Week of September October 10th - October 17th**
+Met with group to discuss Architecture milestone. Fixed and redid the design requirement to better depict screens of app.  Completed the views section on Architecture milestone.
