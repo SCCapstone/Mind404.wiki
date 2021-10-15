@@ -24,7 +24,7 @@
 
 <img width="200" height="400" src="">
 
-<img width="783" alt="Screen Shot 2021-09-26 at 8 21 59 PM" src="https://user-images.githubusercontent.com/59397322/134829498-427330d7-87b8-4d5b-a936-6e4e0fc1e381.png">
+<img width="783" src="https://github.com/SCCapstone/Mind404/blob/main/images/Home%20Page.png">
 
 <img width="814" alt="Screen Shot 2021-09-26 at 8 22 23 PM" src="https://user-images.githubusercontent.com/59397322/134829512-9b45d942-ef49-48b7-a869-110e111b252f.png">
 
