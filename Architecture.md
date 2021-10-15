@@ -48,3 +48,7 @@ Firebase schema:
 Common queries:
 
 Views of App:
+<img width="200" height="400" src="">
+<img width="200" height="400" src="">
+<img width="200" height="400" src="">
+<img width="200" height="400" src="">
