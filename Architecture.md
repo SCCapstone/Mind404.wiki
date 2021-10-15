@@ -48,15 +48,51 @@ Firebase schema:
 Common queries:
 
 Views of App:
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Splash%20Screen.png">
 ## Splash Screen ##
 
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
 <img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
+
+<img width="200" height="400" src="">
+## ##
