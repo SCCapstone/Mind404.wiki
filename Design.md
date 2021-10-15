@@ -20,17 +20,13 @@
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Filter%20page.png">
 
-<img width="200" height="400" src="">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
-<img width="200" height="400" src="">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
-<img width="783" src="https://github.com/SCCapstone/Mind404/blob/main/images/Home%20Page.png">
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
 
-<img width="814" alt="Screen Shot 2021-09-26 at 8 22 23 PM" src="https://user-images.githubusercontent.com/59397322/134829512-9b45d942-ef49-48b7-a869-110e111b252f.png">
 
-<img width="1051" alt="Screen Shot 2021-09-26 at 8 22 45 PM" src="https://user-images.githubusercontent.com/59397322/134829528-8ebeb787-f170-45c5-a05e-e0a8f06f0910.png">
-
-<img width="989" alt="Screen Shot 2021-09-26 at 8 23 14 PM" src="https://user-images.githubusercontent.com/59397322/134829542-79d2cb64-4b5d-43a8-8005-b5b8a2f0c70a.png">
 
 
 
