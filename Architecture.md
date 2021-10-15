@@ -50,13 +50,13 @@ Common queries:
 Views of App:
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Splash%20Screen.png">
-## Splash Screen ##
+### Splash Screen
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Main%20Menu.png">
-## Main Menu ##
+### Main Menu
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Login%20Screen.png">
-## Login Screen ##
+### Login Screen
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Create%20Account.png">
 ## Create Account ##
