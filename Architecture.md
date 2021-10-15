@@ -111,9 +111,3 @@ Views of App:
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Profile%20Edit.png">
 ## Profile Edit ##
-
-<img width="200" height="400" src="">
-##  ##
-
-<img width="200" height="400" src="">
-##  ##
