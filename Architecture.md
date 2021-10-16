@@ -219,3 +219,38 @@ Views of App:
 <p>MainBackground- grubber background</p>
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>TextField- takes in user information</p>
+
+Petros: Settings (User, payment, etc.)
+
+<p>_____________________________________________________</p>
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
+
+### Settings
+<p>MainBackground- grubber background</p>
+<p>MenuBar- display four main menu buttons for navigation</p>
+<p>Buttons- Update Email, Change Name, Notification Services, Privacy, Payment Methods, Registered Addresses, Edit Profile and Change Password<\p>
+<p>Icon- home icon will take user to home page<\p>
+
+<p>_____________________________________________________</p>
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Notification%20Services.png">
+
+### Notification Services
+<p>MainBackground- grubber background</p>
+<p>CheckBoxes- toggle settings on or off</p>
+<p>Buttons- save button which saves the settings<\p>
+
+<p>_____________________________________________________</p>
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Privacy.png">
+
+### Privacy
+<p>MainBackground- grubber background</p>
+<p>CheckBoxes- toggle settings on or off</p>
+<p>Buttons- save button which saves the settings<\p>
+
+<p>_____________________________________________________</p>
+<img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Change%20Password.png">
+
+### Change Password
+<p>MainBackground- grubber background</p>
+<p>TextField- takes in user's information</p>
+<p>Buttons- update button which updates the user's information<\p>
