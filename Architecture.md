@@ -220,8 +220,6 @@ Views of App:
 <p>MenuBar- display four main menu buttons for navigation</p>
 <p>TextField- takes in user information</p>
 
-Petros: Settings (User, payment, etc.)
-
 <p>_____________________________________________________</p>
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
