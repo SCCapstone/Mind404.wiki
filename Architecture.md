@@ -40,7 +40,7 @@ Visual Studio Code- code development
 npm - connection with emulator
 
 UML/State Maintenance:
-////
+![uml mind404](https://user-images.githubusercontent.com/59397322/137643747-39129c7e-fc60-4212-9c4b-c011e24210ab.jpeg)
 
 Firebase schema:
 /////set of tables/documents with list of attributes and their types/////
