@@ -253,8 +253,9 @@ Views of App:
 <p>TextField- takes in user's information</p>
 <p>Buttons- update button which updates the user's information<\p>
 ***<p>
-![](file:///Users/douglaswendel/Desktop/Architecture%20Milestone/Screen%20Shot%202021-10-17%20at%205.37.16%20PM.png)
+<p>_____________________________________________________</p>
 
+https://i.imgur.com/cUGbOab.png
 <p>_____________________________________________________</p>
 
 <p>Database Queries<p>
