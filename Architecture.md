@@ -252,3 +252,39 @@ Views of App:
 <p>MainBackground- grubber background</p>
 <p>TextField- takes in user's information</p>
 <p>Buttons- update button which updates the user's information<\p>
+***<p>
+![](file:///Users/douglaswendel/Desktop/Architecture%20Milestone/Screen%20Shot%202021-10-17%20at%205.37.16%20PM.png)
+
+<p>_____________________________________________________</p>
+
+<p>Database Queries<p>
+
+<p>1.	Selecting a user by ID 
+<p>WHERE id = x
+<p>This is to simply select a user by their id upon the creation of their account. 
+
+<p>New Firebase(‘https://grubber-4a87a-default-rtdb.firebaseio.com//user/1%27). 
+<p>Once(‘value’, function(snap) {
+<p>Console.log(‘I found the user’, snap.val());
+<p>});
+
+
+<p>2.	Finding a users email address
+<p>WHERE email = x
+
+<p>New Firebase(https://grubber-4a87a-default-rtdb.firebaseio.com/user)
+<p>.startAt(‘dpwendel@email.sc.edu’)
+<p>.endAt(‘dpwendel@email.sc.edu’)
+<p>.once(‘value’, function(snap) {
+<p>Console.log(‘accounts with this email address are ‘ , snap.val())
+<p>});
+
+<p>3.	Finding a users phone number
+<p>WHERE phone number = x
+
+<p>New Firebase(https://grubber-4a87a-default-rtdb.firebaseio.com/user)
+<p>.startAt(‘8439951802)
+<p>.endAt(‘8439951802’)
+<p>.once(‘value’, function(snap) {
+<p>Console.log(‘accounts with this phone number are ‘ , snap.val())
+<p>});
