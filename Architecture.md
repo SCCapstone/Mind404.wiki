@@ -255,7 +255,7 @@ Views of App:
 ***<p>
 <p>_____________________________________________________</p>
 
-https://i.imgur.com/cUGbOab.png
+![](https://i.imgur.com/cUGbOab.png)
 <p>_____________________________________________________</p>
 
 <p>Database Queries<p>
