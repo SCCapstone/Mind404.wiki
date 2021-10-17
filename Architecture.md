@@ -1,23 +1,23 @@
 Languages: 
-React-native
+React-native: Allows us to build android applications.
 
 Frameworks:
-React-native
+React-native: Allows us to build android applications.
 
 Libraries:
-<br />react-native vector-icons
-<br />react-native-map-link
-<br />react-native-navigation (or react navigation)
-<br />react-native-firebase/auth (authentication library for accounts https://firebase.google.com/products/auth/)
+<br />react-native vector-icons: Allows us to add custom icons into our application. 
+<br />react-native-map-link: Easy accessibility to users location while inside our application.  
+<br />react-native-navigation (or react navigation): Allows us to implement navigation functionality into our application.  
+<br />react-native-firebase/auth (authentication library for accounts https://firebase.google.com/products/auth/): Provide sdks that allow us to easily authenticate users in our applications. 
 
 Services:
-Firebase
+Google Firebase: Service that will allow us to host data stored from our application and reporting/ fixing bug crashes.
 
 API's:
  api
 
 Package/Build Manager:
-npm
+npm: Used to publish, discover, install and run android package application. 
 
 Personal Work Plan
 
