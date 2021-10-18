@@ -15,3 +15,6 @@ Worked with team Requirements deadline.
 
 ### **Week of October 3rd- October 9nth**
 https://github.com/SCCapstone/research-milestone-tylershatley
+
+### **Week of October 10nth- October 16th**
+Worked with team to meet the Architecture milestone requirement.
