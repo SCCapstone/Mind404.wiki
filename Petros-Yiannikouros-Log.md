@@ -21,3 +21,7 @@ Researching technologies.
 ### **Week of October 4th - October 10th**
 
 Helped group assignment for requirements and completed individual assignment in React Native.
+
+### **Week of October 11th - October 17th**
+
+Met with team to split Architecture milestone. Completed my part of the Architecture wiki.
