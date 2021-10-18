@@ -21,3 +21,7 @@ Continuing my research and understanding of the technologies we are going to use
 # Week of Oct 3- Oct 10
 
 continued research on react native and coded my mini project. I also added the necessary additions to our design that the teacher requested. I also did 3 POC issues.
+
+# Week of Oct 10 - Oct 17
+
+I met with group and helped go over plan of attack. I did numbers 3 and 4 of Mobile application by building a uml and discussing the maintain state.
