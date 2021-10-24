@@ -20,3 +20,9 @@ Began doing personal research on react-native.
 
 # Week of October 3 - October 10
 Continued working with react-native
+
+# Week of October 11 - October 18
+Met with my group on Wednesday to discuss issues having with react-native npm compiling and deliverables
+
+# Week of October 18 - October 25
+Continued to meet with my group to debug our program. I pushed the create account button and am working on navigation to separate pages
