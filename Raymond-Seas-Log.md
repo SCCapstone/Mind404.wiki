@@ -18,3 +18,6 @@ Completed research milestone, compiled list for requirement milestone, utilized 
 
 ### **Week of September October 10th - October 17th**
 Met with group to discuss Architecture milestone. Fixed and redid the design requirement to better depict screens of app.  Completed the views section on Architecture milestone.
+
+### **Week of September October 17th - October 24th**
+Created and worked on readme file.  Met with group and completed source control milestone.
