@@ -25,3 +25,7 @@ Helped group assignment for requirements and completed individual assignment in 
 ### **Week of October 11th - October 17th**
 
 Met with team to split Architecture milestone. Completed my part of the Architecture wiki.
+
+### **Week of October 18th - October 24th**
+
+Pushed changes to github. Troubleshot synchronicity with team.
