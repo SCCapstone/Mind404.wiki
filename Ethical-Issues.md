@@ -1,4 +1,3 @@
-Identify any ethical issues raised by your software. For example:
-* Are users' privacy expectations met by your software?
-* Could the use of your software result in racial, gender, religious, or any other type of discrimination? How does your software try to mitigate this problem?
-* Can your software by abused by some users to cause harm to other users? or to the public at large? How do you mitigate it?
+Users privacy will be protected using duo multi factor authentication. This will ensure for the most optimal protection of user passwords/usernames, as well as profile information. This software will not lead to discrimination because we are not adding an option to be able to add your race. The developers on our team believe this is not important to add because everyone is equal. There is no need to split ethnicity or religion in groups. All companies using our app will have to follow our strict ethical guidelines on equality with a no tolerance policy on discrimination or harassment. If any companies fail to meet our requirements they will be suspended from the app indefinitely and if the infraction is serious they will be permanently removed. 
+
+This software will have the ability to have companies and people interact with each-other. To mitigate risk we will create an algorithm that blocks all use of foul language. If there is harassment or abuse that cant be tracked by the algorithm, we will also have someone monitoring the conversations as a backup to ensure safety of all. 
