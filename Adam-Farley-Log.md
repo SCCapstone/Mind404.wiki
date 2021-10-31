@@ -29,3 +29,7 @@ I met with group and helped go over plan of attack. I did numbers 3 and 4 of Mob
 # Week of Oct 17 - Oct 24
 
 I met with group and we ran into trouble getting everyone to be able to open up the project after pulling from github. I created a new project for the group that now works. Then did my push,pull, merge conflict requirement 
+
+# Week of Oct 24 - Oct 31
+
+I did the ethics wiki page.
