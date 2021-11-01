@@ -26,3 +26,6 @@ Met with my group on Wednesday to discuss issues having with react-native npm co
 
 # Week of October 18 - October 25
 Continued to meet with my group to debug our program. I pushed the create account button and am working on navigation to separate pages
+
+# Week of October 26 - November 2 
+Continued to work on the program. Developed multiple pages in our program and worked on create account page and login page (have not committed/pushed yet)
