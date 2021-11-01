@@ -10,10 +10,10 @@ Continued learning react native, worked with team to solve issues with previous 
 ### **Week of September 19th - September 26th**
 Worked on wireframes for design milestone, created theme for app
 
-### **Week of September 26th - October 3th**
+### **Week of September 26th - October 3rd*
 Worked on getting react native set up on my computer, watched lectures for upcoming milestones
 
-### **Week of September October 3th - October 10th**
+### **Week of September October 3rd - October 10th**
 Completed research milestone, compiled list for requirement milestone, utilized react-native in a project
 
 ### **Week of September October 10th - October 17th**
@@ -21,3 +21,6 @@ Met with group to discuss Architecture milestone. Fixed and redid the design req
 
 ### **Week of September October 17th - October 24th**
 Created and worked on readme file.  Met with group and completed source control milestone.
+
+### **Week of September October 24th - October 31st**
+Worked on issue milestone, studied react-native syntax
