@@ -33,3 +33,7 @@ I met with group and we ran into trouble getting everyone to be able to open up 
 # Week of Oct 24 - Oct 31
 
 I did the ethics wiki page.
+
+# Week of Oct 31 - Nov 7
+
+started working on basic fundamentals of app and tieing in the API
