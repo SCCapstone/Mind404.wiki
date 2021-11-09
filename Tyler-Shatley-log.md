@@ -24,3 +24,6 @@ Worked with team to accomplish Source Control milestone.
 
 ### **Week of October 24th - October 30th**
 Worked with team to meet the Ethical, Legal and Security milestone.
+
+### **Week of October 31st - November 6th**
+Met with team to discuss roles for December 3rd milestone.
