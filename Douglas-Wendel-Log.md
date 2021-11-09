@@ -29,3 +29,6 @@ Continued to meet with my group to debug our program. I pushed the create accoun
 
 # Week of October 26 - November 2 
 Continued to work on the program. Developed multiple pages in our program and worked on create account page and login page (have not committed/pushed yet)
+
+#Week of November 2-9
+Finished rewriting the program to accept multiple pages such as Login and Create Account. These pages are opened once the button is pressed. Met with my team on Monday at 2:00 to discuss next ideas. 
