@@ -24,3 +24,6 @@ Created and worked on readme file.  Met with group and completed source control 
 
 ### **Week of September October 24th - October 31st**
 Worked on issue milestone, studied react-native syntax
+
+### **Week of September October 31st - November 7th**
+Got together with group to discuss future programming tactics
