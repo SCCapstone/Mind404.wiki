@@ -37,3 +37,7 @@ I did the ethics wiki page.
 # Week of Oct 31 - Nov 7
 
 started working on basic fundamentals of app and tieing in the API
+
+# Week of Oct 7 - Nov 14
+
+created input for login, added screens, configured firebase to app
