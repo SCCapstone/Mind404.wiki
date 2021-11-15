@@ -29,3 +29,15 @@ Met with team to split Architecture milestone. Completed my part of the Architec
 ### **Week of October 18th - October 24th**
 
 Pushed changes to github. Troubleshot synchronicity with team.
+
+### **Week of October 25th - October 31st**
+
+Met with team to discuss game plan for November.
+
+### **Week of November 1st - November 7th**
+
+Met with team and started working on 20% app functionality milestone.
+
+### **Week of November 8th - November 15th**
+
+Researched react native and added code for login and home screens.
