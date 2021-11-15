@@ -27,3 +27,6 @@ Worked with team to meet the Ethical, Legal and Security milestone.
 
 ### **Week of October 31st - November 6th**
 Met with team to discuss roles for December 3rd milestone.
+
+### **Week of October 7th - November 13th**
+Worked on learning firebase rules and configurations.
