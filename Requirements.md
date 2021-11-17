@@ -17,7 +17,7 @@ FirstName: String
 
 LastName: String
 
-EmailAdress: String
+EmailAddress: String
 
 Location: String
 
@@ -58,12 +58,14 @@ CreditCard: String
 
 **1.3.2  Add contact information**
 
-Users will be able to add and update contact information.
+Users will be able to add and update users contact information.
 
-Adding 
+firstName: String
+
+lastName: String
+
 phoneNumber: String
 
-Able to edit
 emailAdress: String
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
@@ -72,7 +74,13 @@ emailAdress: String
 
 There will be a settings menu with multiple options.
 
-Edit things such as relevance/ distance with regards to users provided location.
+Update Contact information (all information provided above)
+
+Notification settings: Which allow user to turn off and on notifications that will be sent with regards to things such as job listings and job confirmations.
+
+Edit Payment methods: 
+
+able to change creditCard: String 
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
@@ -86,17 +94,26 @@ There will be an option to delete account/profile.
 
 User will have ability to view past services.
 
+This will be done through a list<pastServices> search done through the user.
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Services.png">
 
 **1.7    View past customers**
 
 Providers should be able to see their past customers.
 
+This will be done through a list<pastServices> and grabbing attribute customer:String
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Past%20Customers.png">
 
 **2.1    View services**
 
-A list of services will be shown to a user.
+A list of services will be shown to a user posted by other users. 
+
+Services attributes entail
+
+
+
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
