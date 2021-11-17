@@ -78,9 +78,10 @@ Update Contact information (all information provided above)
 
 Notification settings: Which allow user to turn off and on notifications that will be sent with regards to things such as job listings and job confirmations.
 
-Edit Payment methods: 
+Edit Payment methods, able to change creditCard: String 
 
-able to change creditCard: String 
+Edit Profile: (page and information up above)
+
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
@@ -110,16 +111,22 @@ This will be done through a list<pastServices> and grabbing attribute customer:S
 
 A list of services will be shown to a user posted by other users. 
 
-Services attributes entail
+Services attributes shown entail 
 
+name_of_service: String
 
+price: int
+
+date_created: String
+
+location: String
 
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
 **2.2    Filter through services**
 
-User will have ability to filter through the services.
+User will have ability to filter through the services by price, date posted, kind of job and location of service. 
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Service%20Page.png">
 
@@ -156,13 +163,22 @@ Users will be able to contact providers based on their provided contact informat
 
 **5.1    Rate as customer**
 
-Users will be able to leave ratings on providers based on previous services by clicking on the profile's rating
+Users will be able to leave ratings on providers based on previous services by clicking on the profile's rating.
+
+Attributes used to rate a service provider as a customer
+
+stars: int, showing a rating out of 5 based upon satisfaction of service. 
+
+recommendation: String, user recommends things to service provider based upon opinion of user. 
+
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Updated Profile Page.PNG">
 
 **6.1    cancel service**
 
 User will be able to view and cancel scheduled appointments at their discretion
+
+When user cancels a service, this changes the status: boolean attribute attached to the service object.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Appointments%20Page.PNG">
 
