@@ -12,7 +12,8 @@ This is the first interactive screen the user will see.
 There are two possible accounts to create. Accounts will be stored in either JSON or another backend database.
 
 Attributes to be created in account creation process.
-FirstName: String /n
+FirstName: String 
+
 LastName: String
 EmailAdress: String
 Location: String
