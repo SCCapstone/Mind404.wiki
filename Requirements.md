@@ -11,6 +11,16 @@ This is the first interactive screen the user will see.
 
 There are two possible accounts to create. Accounts will be stored in either JSON or another backend database.
 
+Attributes to be created in account creation process.
+FirstName: String
+LastName: String
+EmailAdress: String
+Location: String
+Occupation: String
+UserName: String
+Password: String
+CreditCard: String
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20provider.png">
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20user.png">
 
@@ -18,17 +28,35 @@ There are two possible accounts to create. Accounts will be stored in either JSO
 
 Users will be able to edit their profile as needed.
 
+Users are able to edit all of their account information which includes
+FirstName: String
+LastName: String
+EmailAdress: String
+Location: String
+Occupation: String
+UserName: String
+Password: String
+CreditCard: String
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/b63adae3669cf8107fa7842f0c915d40c473e33b/images/Profile%20Edit.png">
 
 **1.3.2  Add contact information**
 
 Users will be able to add and update contact information.
 
+Adding 
+phoneNumber: String
+
+Able to edit
+emailAdress: String
+
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Contact%20Info.png">
 
 **1.4    Update user settings**
 
 There will be a settings menu with multiple options.
+
+Edit things such as relevance/ distance with regards to users provided location.
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/main/images/Settings.png">
 
