@@ -12,14 +12,21 @@ This is the first interactive screen the user will see.
 There are two possible accounts to create. Accounts will be stored in either JSON or another backend database.
 
 Attributes to be created in account creation process.
+
 FirstName: String 
 
 LastName: String
+
 EmailAdress: String
+
 Location: String
+
 Occupation: String
+
 UserName: String
+
 Password: String
+
 CreditCard: String
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/10677fb6fe550813069a9c8038dd76a4a301ce5c/images/Create%20Account%20as%20service%20provider.png">
