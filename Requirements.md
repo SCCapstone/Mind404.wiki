@@ -37,13 +37,21 @@ CreditCard: String
 Users will be able to edit their profile as needed.
 
 Users are able to edit all of their account information which includes
+
 FirstName: String
+
 LastName: String
+
 EmailAdress: String
+
 Location: String
+
 Occupation: String
+
 UserName: String
+
 Password: String
+
 CreditCard: String
 
 <img width="200" height="400" src="https://github.com/SCCapstone/Mind404/blob/b63adae3669cf8107fa7842f0c915d40c473e33b/images/Profile%20Edit.png">
