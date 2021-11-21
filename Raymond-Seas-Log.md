@@ -27,3 +27,9 @@ Worked on issue milestone, studied react-native syntax
 
 ### **Week of September October 31st - November 7th**
 Got together with group to discuss future programming tactics
+
+### **Week of September November 7th - November 14th**
+Worked on navigation in application. Created new screen foundation as well as a couple of the screens
+
+### **Week of September November 14th - November 21st**
+Worked with group to help fix firebase issues
