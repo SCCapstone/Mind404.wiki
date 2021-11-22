@@ -41,3 +41,7 @@ started working on basic fundamentals of app and tieing in the API
 # Week of Oct 7 - Nov 14
 
 created input for login, added screens, configured firebase to app
+
+#week of nov 14- nov21
+
+added nodemodules and .expo to gitignore and got authentication to correctly work with data being stored into firebase from login and registration
