@@ -38,6 +38,10 @@ Met with team to discuss game plan for November.
 
 Met with team and started working on 20% app functionality milestone.
 
-### **Week of November 8th - November 15th**
+### **Week of November 8th - November 14th**
 
 Researched react native and added code for login and home screens.
+
+### **Week of November 15th - November 21th**
+
+Filled out Home screen with map and bottom nav bar. Also implemented navigation to other screens.
