@@ -33,3 +33,6 @@ Worked on navigation in application. Created new screen foundation as well as a 
 
 ### **Week of September November 14th - November 21st**
 Worked with group to help fix firebase issues
+
+### **Week of September November 21st - November 28th**
+continued working on code
