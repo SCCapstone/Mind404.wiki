@@ -16,9 +16,11 @@ Met with our group to discuss how we are going to go about working on the design
 Created a diagram to help us have a brief overview for our milestone. 
 
 # Week of September 27 - October 3
+
 Began doing personal research on react-native.
 
 # Week of October 3 - October 10
+
 Continued working with react-native
 
 # Week of October 11 - October 18
@@ -28,10 +30,21 @@ Met with my group on Wednesday to discuss issues having with react-native npm co
 Continued to meet with my group to debug our program. I pushed the create account button and am working on navigation to separate pages
 
 # Week of October 26 - November 2 
+
 Continued to work on the program. Developed multiple pages in our program and worked on create account page and login page (have not committed/pushed yet)
 
-#Week of November 2-9
+# Week of November 2-9
+
 Finished rewriting the program to accept multiple pages such as Login and Create Account. These pages are opened once the button is pressed. Met with my team on Monday at 2:00 to discuss next ideas. 
 
-#Week of November 10-17
+# Week of November 10-17
+
 Continued working on the pages, worked with group to figure out integration of firebase and firebase authentication
+
+# Week of November 18-24
+
+Continued working on pages, integrated logos, background images, icons, worked inside of firebase
+
+# Week of November 25-31
+
+Finalized program, beta testing, navigation bar
