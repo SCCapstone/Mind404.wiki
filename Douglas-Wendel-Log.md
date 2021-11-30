@@ -32,3 +32,6 @@ Continued to work on the program. Developed multiple pages in our program and wo
 
 #Week of November 2-9
 Finished rewriting the program to accept multiple pages such as Login and Create Account. These pages are opened once the button is pressed. Met with my team on Monday at 2:00 to discuss next ideas. 
+
+#Week of November 10-17
+Continued working on the pages, worked with group to figure out integration of firebase and firebase authentication
