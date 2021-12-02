@@ -48,3 +48,6 @@ Continued working on pages, integrated logos, background images, icons, worked i
 # Week of November 25-31
 
 Finalized program, beta testing, navigation bar
+
+# Week of December 1-7
+Final changes with pages, added more detail to pages, began working on implementing calendar 
