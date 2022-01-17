@@ -49,3 +49,7 @@ added nodemodules and .expo to gitignore and got authentication to correctly wor
 # week of nov 21 - nov 28
 
 continuing to work on navigation and functionality
+
+# week of jan 10-jan 17
+
+working on beta issues
