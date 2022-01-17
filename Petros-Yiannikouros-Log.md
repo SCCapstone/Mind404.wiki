@@ -45,3 +45,7 @@ Researched react native and added code for login and home screens.
 ### **Week of November 15th - November 21th**
 
 Filled out Home screen with map and bottom nav bar. Also implemented navigation to other screens.
+
+### **Week of January 10th - January 17th**
+
+Filling out screens
