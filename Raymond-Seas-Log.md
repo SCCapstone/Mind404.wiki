@@ -39,3 +39,6 @@ continued working on code
 
 ### **Week of September November 28th - December 5th**
 Implemented separate user navigation for client/provider, restructured folder and file structure to better suit navigation, implemented user change email/password, implemented various provider screens including tab navigation, created firebase collection for services posted by provider, implemented provider ability to post service, implemented basic display of firestore information, met with team to complete POC demo
+
+### **Week of September January 9th - January 16th**
+Began looking at testing implementations, expanded on services interaction for client users, can now view service details, added blank booking screen, implemented a popup menu in registration screen
