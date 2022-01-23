@@ -51,3 +51,9 @@ Finalized program, beta testing, navigation bar
 
 # Week of December 1-7
 Final changes with pages, added more detail to pages, began working on implementing calendar 
+
+# Week of January 10-17
+Began to go over the information provided in capstone website. Regroup with my teammates.
+
+# Week of January 18-24
+...
