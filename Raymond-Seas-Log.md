@@ -42,3 +42,7 @@ Implemented separate user navigation for client/provider, restructured folder an
 
 ### **Week of September January 9th - January 16th**
 Began looking at testing implementations, expanded on services interaction for client users, can now view service details, added blank booking screen, implemented a popup menu in registration screen
+
+
+### **Week of September January 16th - January 23rd**
+Started implementation of chat feature
