@@ -53,3 +53,7 @@ continuing to work on navigation and functionality
 # week of jan 10-jan 17
 
 working on beta issues
+
+# week of jan 17-jan 24
+
+Tested may different styles of testing and decided to go with jest and react native testing library. created a unit test and tried out othere tests
