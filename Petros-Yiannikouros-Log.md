@@ -48,4 +48,12 @@ Filled out Home screen with map and bottom nav bar. Also implemented navigation 
 
 ### **Week of January 10th - January 17th**
 
-Filling out screens
+Filling out screens.
+
+### **Week of January 18th - January 24th**
+
+Filling out profile and profile edit screens.
+
+### **Week of January 25th - January 30th**
+
+Continuing to fill out profile and profile edit screens.
