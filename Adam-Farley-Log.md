@@ -57,3 +57,7 @@ working on beta issues
 # week of jan 17-jan 24
 
 Tested may different styles of testing and decided to go with jest and react native testing library. created a unit test and tried out othere tests
+
+# week of jan 24-jan 31
+
+completed the unit and behavior test
