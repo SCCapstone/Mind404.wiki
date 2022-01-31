@@ -46,3 +46,6 @@ Began looking at testing implementations, expanded on services interaction for c
 
 ### **Week of September January 16th - January 23rd**
 Started implementation of chat feature
+
+### **Week of September January 23rd - January 30th**
+Determining whether or not chat implementation reliable and possible at the current state of project
