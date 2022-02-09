@@ -62,6 +62,6 @@ Tested may different styles of testing and decided to go with jest and react nat
 
 completed the unit and behavior test
 
-# week of jan 24-jan 31
+# week of jan 31-feb 7
 
 continuing testing and additions of the project
