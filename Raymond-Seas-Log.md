@@ -49,3 +49,17 @@ Started implementation of chat feature
 
 ### **Week of September January 23rd - January 30th**
 Determining whether or not chat implementation reliable and possible at the current state of project
+
+### **Week of September January 30th - February 6th**
+Posted beta release features, assigned group members to various features, worked on calendar feature
+
+### **Week of September February 6th - February 13th**
+completed two of three features assigned to me, worked on calendar feature
+
+### **Week of September February 13th - February 20th**
+
+
+### **Week of September February 20th - February 27th**
+
+
+### **Week of September February 27th - March 6th**
