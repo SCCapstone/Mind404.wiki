@@ -65,3 +65,7 @@ completed the unit and behavior test
 # week of jan 31-feb 7
 
 continuing testing and additions of the project
+
+# week of feb 7-feb 14
+
+continuing testing and additions of the project
