@@ -57,7 +57,7 @@ Posted beta release features, assigned group members to various features, worked
 completed two of three features assigned to me, worked on calendar feature
 
 ### **Week of September February 13th - February 20th**
-
+Completed calendar functionality, user can post and delete events specific to certain dates, stored in firebase.  Finished portion of work for upcoming milestone.
 
 ### **Week of September February 20th - February 27th**
 
