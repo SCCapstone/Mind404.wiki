@@ -56,4 +56,19 @@ Final changes with pages, added more detail to pages, began working on implement
 Began to go over the information provided in capstone website. Regroup with my teammates.
 
 # Week of January 18-24
-...
+Worked with jest to understand it more in depth
+
+# Week of January 24-31
+Began creating Jest tests
+
+# Week of January 31- February 7
+Minor changes to program
+
+# Week of February 7-14
+Began research about search bar and filtering listings
+
+# Week of February 14-20
+Started implementing the search bar
+
+# Week of February 20-27
+Search Bar debugging
