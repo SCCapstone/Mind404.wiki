@@ -69,3 +69,7 @@ continuing testing and additions of the project
 # week of feb 7-feb 14
 
 continuing testing and additions of the project
+
+# week of feb 14-feb 21
+
+made favorites screen and added to provider home screen
