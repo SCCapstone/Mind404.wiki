@@ -60,6 +60,6 @@ completed two of three features assigned to me, worked on calendar feature
 Completed calendar functionality, user can post and delete events specific to certain dates, stored in firebase.  Finished portion of work for upcoming milestone.
 
 ### **Week of September February 20th - February 27th**
-
+Completed filter function and implemented delete service button for provider.  Built and tested apk.
 
 ### **Week of September February 27th - March 6th**
