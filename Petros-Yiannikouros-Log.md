@@ -57,3 +57,23 @@ Filling out profile and profile edit screens.
 ### **Week of January 25th - January 30th**
 
 Continuing to fill out profile and profile edit screens.
+
+### **Week of September January 30th - February 6th**
+
+Updated provider profile screen
+
+### **Week of September February 6th - February 13th**
+
+Added upload picture functionality
+
+### **Week of September February 13th - February 20th**
+
+Added provider profile to service details.
+
+### **Week of September February 20th - February 27th**
+
+Added home screen recommended service.
+
+### **Week of September February 27th - March 6th**
+
+Discussed with team what to do regarding issues.
