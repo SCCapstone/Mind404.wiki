@@ -63,3 +63,9 @@ Completed calendar functionality, user can post and delete events specific to ce
 Completed filter function and implemented delete service button for provider. Completed provider home screen. Built, tested, and uploaded apk.
 
 ### **Week of September February 27th - March 6th**
+Began looking into issues revolving around app crashing
+
+### **Week of September March 6th - March 13th**
+--Spring Break
+
+### **Week of September March 13th - March 20th**
