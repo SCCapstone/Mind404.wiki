@@ -77,3 +77,7 @@ made favorites screen and added to provider home screen
 # week of feb 21-feb 27
 
 finished issues I was assigned
+
+#week of feb 27-march 4
+
+working on beta fixes and additions to application
