@@ -72,3 +72,11 @@ Started implementing the search bar
 
 # Week of February 20-27
 Search Bar debugging
+
+# Week of February 28-March 7
+Minor changes
+
+# Week of March 8 - 15
+Spring Break, email verification and appearance changes
+
+
