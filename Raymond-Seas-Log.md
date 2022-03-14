@@ -66,6 +66,6 @@ Completed filter function and implemented delete service button for provider. Co
 Began looking into issues revolving around app crashing
 
 ### **Week of September March 6th - March 13th**
-Fixed UI issues on services list screen, updated drop down menu in signup, added app name and app image
+Fixed UI issues on services list screen, updated drop down menu in signup, added app name and app image, added RC1 release enhancements
 
 ### **Week of September March 13th - March 20th**
