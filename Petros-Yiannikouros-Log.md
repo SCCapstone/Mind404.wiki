@@ -79,3 +79,7 @@ Added home screen recommended service.
 Discussed with team what to do regarding issues.
 
 ### **Week of September March 7th - March 13th**
+
+Discussed with team upcoming RC1 Milestone.
+
+### **Week of September March 14th - March 21st**
