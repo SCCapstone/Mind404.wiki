@@ -83,3 +83,5 @@ Discussed with team what to do regarding issues.
 Discussed with team upcoming RC1 Milestone.
 
 ### **Week of September March 14th - March 21st**
+
+Fixed login issue. Users now stay logged in. Started ratings system.
