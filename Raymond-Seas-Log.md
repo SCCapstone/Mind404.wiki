@@ -69,3 +69,6 @@ Began looking into issues revolving around app crashing
 Fixed UI issues on services list screen, updated drop down menu in signup, added app name and app image, added RC1 release enhancements
 
 ### **Week of September March 13th - March 20th**
+Continued work enhancing filter feature, fixed issue with refreshing list of services, fixed issue where the wrong time would be displayed on the services, updated flatlist interface, looked into crashing issue as well as possible causes and fixes
+
+### **Week of September March 20th - March 27th**
