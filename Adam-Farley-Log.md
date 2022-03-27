@@ -78,6 +78,22 @@ made favorites screen and added to provider home screen
 
 finished issues I was assigned
 
-#week of feb 27-march 4
+# week of feb 27-march 4
 
 working on beta fixes and additions to application
+
+# week of march 4-march 13
+
+spring break
+
+# week of march 13-march 20
+
+working on adding to client screen, data checks
+
+# week of march 20-march 27
+
+working on my assigned issues with client screen and data checks
+
+
+
+
