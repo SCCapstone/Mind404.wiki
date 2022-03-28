@@ -72,3 +72,4 @@ Fixed UI issues on services list screen, updated drop down menu in signup, added
 Continued work enhancing filter feature, fixed issue with refreshing list of services, fixed issue where the wrong time would be displayed on the services, updated flatlist interface, looked into crashing issue as well as possible causes and fixes
 
 ### **Week of September March 20th - March 27th**
+Debugging issues with trying to create tests, continued work on filter functionality, fixed new found issues throughout the application
