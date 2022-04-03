@@ -13,63 +13,66 @@ Worked on wireframes for design milestone, created theme for app
 ### **Week of September 26th - October 3rd*
 Worked on getting react native set up on my computer, watched lectures for upcoming milestones
 
-### **Week of September October 3rd - October 10th**
+### **Week of October 3rd - October 10th**
 Completed research milestone, compiled list for requirement milestone, utilized react-native in a project
 
-### **Week of September October 10th - October 17th**
+### **Week of October 10th - October 17th**
 Met with group to discuss Architecture milestone. Fixed and redid the design requirement to better depict screens of app.  Completed the views section on Architecture milestone.
 
-### **Week of September October 17th - October 24th**
+### **Week of October 17th - October 24th**
 Created and worked on readme file.  Met with group and completed source control milestone.
 
-### **Week of September October 24th - October 31st**
+### **Week of October 24th - October 31st**
 Worked on issue milestone, studied react-native syntax
 
-### **Week of September October 31st - November 7th**
+### **Week of October 31st - November 7th**
 Got together with group to discuss future programming tactics
 
-### **Week of September November 7th - November 14th**
+### **Week of November 7th - November 14th**
 Worked on navigation in application. Created new screen foundation as well as a couple of the screens
 
-### **Week of September November 14th - November 21st**
+### **Week of November 14th - November 21st**
 Worked with group to help fix firebase issues
 
-### **Week of September November 21st - November 28th**
+### **Week of November 21st - November 28th**
 continued working on code
 
-### **Week of September November 28th - December 5th**
+### **Week of November 28th - December 5th**
 Implemented separate user navigation for client/provider, restructured folder and file structure to better suit navigation, implemented user change email/password, implemented various provider screens including tab navigation, created firebase collection for services posted by provider, implemented provider ability to post service, implemented basic display of firestore information, met with team to complete POC demo
 
-### **Week of September January 9th - January 16th**
+### **Week of January 9th - January 16th**
 Began looking at testing implementations, expanded on services interaction for client users, can now view service details, added blank booking screen, implemented a popup menu in registration screen
 
 
-### **Week of September January 16th - January 23rd**
+### **Week of January 16th - January 23rd**
 Started implementation of chat feature
 
-### **Week of September January 23rd - January 30th**
+### **Week of January 23rd - January 30th**
 Determining whether or not chat implementation reliable and possible at the current state of project
 
-### **Week of September January 30th - February 6th**
+### **Week of January 30th - February 6th**
 Posted beta release features, assigned group members to various features, worked on calendar feature
 
-### **Week of September February 6th - February 13th**
+### **Week of February 6th - February 13th**
 completed two of three features assigned to me, worked on calendar feature
 
-### **Week of September February 13th - February 20th**
+### **Week of February 13th - February 20th**
 Completed calendar functionality, user can post and delete events specific to certain dates, stored in firebase.  Finished portion of work for upcoming milestone.
 
-### **Week of September February 20th - February 27th**
+### **Week of February 20th - February 27th**
 Completed filter function and implemented delete service button for provider. Completed provider home screen. Built, tested, and uploaded apk.
 
-### **Week of September February 27th - March 6th**
+### **Week of February 27th - March 6th**
 Began looking into issues revolving around app crashing
 
-### **Week of September March 6th - March 13th**
+### **Week of March 6th - March 13th**
 Fixed UI issues on services list screen, updated drop down menu in signup, added app name and app image, added RC1 release enhancements
 
-### **Week of September March 13th - March 20th**
+### **Week of March 13th - March 20th**
 Continued work enhancing filter feature, fixed issue with refreshing list of services, fixed issue where the wrong time would be displayed on the services, updated flatlist interface, looked into crashing issue as well as possible causes and fixes
 
-### **Week of September March 20th - March 27th**
+### **Week of March 20th - March 27th**
 Debugging issues with trying to create tests, continued work on filter functionality, fixed new found issues throughout the application
+
+### **Week of March 27th - April 3rd**
+Corrected lingering issues with other features, completed filter function, built apk and submitted release for RC1 milestone,  continued trying to figure out issues with testing
