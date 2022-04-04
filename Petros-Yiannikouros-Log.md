@@ -62,26 +62,34 @@ Continuing to fill out profile and profile edit screens.
 
 Updated provider profile screen
 
-### **Week of September February 6th - February 13th**
+### **Week of February 6th - February 13th**
 
 Added upload picture functionality
 
-### **Week of September February 13th - February 20th**
+### **Week of February 13th - February 20th**
 
 Added provider profile to service details.
 
-### **Week of September February 20th - February 27th**
+### **Week of February 20th - February 27th**
 
 Added home screen recommended service.
 
-### **Week of September February 27th - March 6th**
+### **Week of February 27th - March 6th**
 
 Discussed with team what to do regarding issues.
 
-### **Week of September March 7th - March 13th**
+### **Week of March 7th - March 13th**
 
 Discussed with team upcoming RC1 Milestone.
 
-### **Week of September March 14th - March 21st**
+### **Week of March 14th - March 21st**
 
 Fixed login issue. Users now stay logged in. Started ratings system.
+
+### **Week of March 21st - March 28th**
+
+Continuing ratings system.
+
+### **Week of March 29th - April 4th**
+
+Finished ratings system on client side.
