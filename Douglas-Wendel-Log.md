@@ -79,4 +79,18 @@ Minor changes
 # Week of March 8 - 15
 Spring Break, email verification and appearance changes
 
+# Week of March 16-23
+
+Began working on the implementation of Email Authentication
+
+# Week of March 24-30
+
+Email Authentication and updated the design and fonts
+
+# Week of March 31 - April 6
+
+Finalized design and fonts as well as continued to work on email implementation but still figuring out
+
+
+
 
