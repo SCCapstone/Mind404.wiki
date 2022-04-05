@@ -94,6 +94,9 @@ working on adding to client screen, data checks
 
 working on my assigned issues with client screen and data checks
 
+# week of march 27 -April 2
+
+finished assigned issues
 
 
 
