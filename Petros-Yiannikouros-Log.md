@@ -93,3 +93,7 @@ Continuing ratings system.
 ### **Week of March 29th - April 4th**
 
 Finished ratings system on client side.
+
+### **Week of April 5th - April 11th**
+
+Bug Fixing.
