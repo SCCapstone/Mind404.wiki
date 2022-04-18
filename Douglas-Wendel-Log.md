@@ -91,6 +91,17 @@ Email Authentication and updated the design and fonts
 
 Finalized design and fonts as well as continued to work on email implementation but still figuring out
 
+# Week of April 7 - 14
+
+Met with group to discuss and fix errors, work on testing ObjectOrientatedProgrammers
+
+
+# Week of April 15 - 21
+
+Worked on website
+
+
+
 
 
 
