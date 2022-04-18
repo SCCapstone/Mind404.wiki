@@ -84,5 +84,6 @@ Handling issues from RC1, testing assigned groups project, labeling issues for Q
 fixed majority of issues coming from RC1 and QA milestones, focused on final app production 
 
 ### **Week of April 10th- April 17th**
+continued working on issues found from testing, created website and began filling out information, prepping for final release, tested other teams application with group
 
 ### **Week of April 17th- April 24th**
