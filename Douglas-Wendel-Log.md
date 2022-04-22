@@ -100,6 +100,9 @@ Met with group to discuss and fix errors, work on testing ObjectOrientatedProgra
 
 Worked on website
 
+# Week of April 22-29
+
+Finalized website, recorded demo
 
 
 
