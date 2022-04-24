@@ -86,4 +86,5 @@ fixed majority of issues coming from RC1 and QA milestones, focused on final app
 ### **Week of April 10th- April 17th**
 continued working on issues found from testing, created website and began filling out information, prepping for final release, tested other teams application with group
 
-### **Week of April 17th- April 24th**
+### **Week of April 17th- April 25th**
+Finished website, Fixed lingering issue in preparation for final release, met with group recorded clips for video, edited and put together video for Final Demo, Built and submitted apk/release 1.0
