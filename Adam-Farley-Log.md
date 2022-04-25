@@ -98,5 +98,28 @@ working on my assigned issues with client screen and data checks
 
 finished assigned issues
 
+# week of April 2 - April 9
+
+continued testing the app, final functionality
+
+# week of April 9 - April 16
+
+continued testing the app
+
+# week of April 16 - April 23
+
+continued testing the app, wrote script for use case
+
+# week of April 23 - April 25
+
+did final demo, and completed testing video
+
+
+
+
+
+
+
+
 
 
