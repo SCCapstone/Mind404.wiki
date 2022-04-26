@@ -78,9 +78,7 @@ Debugging issues with trying to create tests, continued work on filter functiona
 Corrected lingering issues with other features, completed filter function, built apk and submitted release for RC1 milestone,  continued trying to figure out issues with testing
 
 ### **Week of April 3rd - April 10th**
-Handling issues from RC1, testing assigned groups project, labeling issues for QA milestone and working on fixing
-
-### **Week of April 3rd - April 10th**
+Handling issues from RC1, testing assigned groups project, labeling issues for QA milestone and working on fixing.
 fixed majority of issues coming from RC1 and QA milestones, focused on final app production 
 
 ### **Week of April 10th- April 17th**
