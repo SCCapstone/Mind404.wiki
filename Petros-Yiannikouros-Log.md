@@ -96,4 +96,12 @@ Finished ratings system on client side.
 
 ### **Week of April 5th - April 11th**
 
-Bug Fixing.
+Bug Fixing. Team meetings.
+
+### **Week of April 12th - April 17th**
+
+Bug Fixing. Team meetings.
+
+### **Week of April 17th - April 25th**
+
+Video recording.
