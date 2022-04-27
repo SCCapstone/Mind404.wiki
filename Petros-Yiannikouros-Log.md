@@ -100,8 +100,8 @@ Bug Fixing. Team meetings.
 
 ### **Week of April 12th - April 17th**
 
-Bug Fixing. Team meetings.
+Bug Fixing. Team meetings. Final release prep.
 
 ### **Week of April 17th - April 25th**
 
-Video recording.
+Video recording with group.
